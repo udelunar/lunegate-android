@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/item_capability_background"
+        android:layout_width="match_parent"
+        android:layout_height="85dp"
+        android:layout_marginStart="36dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="35dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/ic_item_background"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/item_capability_icon_background"
+        android:layout_width="78dp"
+        android:layout_height="85dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginBottom="5dp"
+        android:src="@drawable/ic_item_capability_background"
+        android:transitionName="@string/transition_item_capability_background"
+        app:layout_constraintStart_toStartOf="@id/item_capability_background"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/item_capability_icon"
+        android:layout_width="40dp"
+        android:layout_height="43dp"
+        android:layout_marginTop="9dp"
+        android:scaleType="center"
+        app:layout_constraintEnd_toEndOf="@id/item_capability_icon_background"
+        app:layout_constraintStart_toStartOf="@id/item_capability_icon_background"
+        app:layout_constraintTop_toTopOf="@id/item_capability_icon_background"
+        tools:src="@drawable/ic_heater" />
+
+    <TextView
+        android:id="@+id/item_capability_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/acre_medium"
+        android:letterSpacing="0.01"
+        android:textAlignment="viewStart"
+        android:textColor="@color/dark_blue"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="@id/item_capability_background"
+        app:layout_constraintStart_toEndOf="@id/item_capability_icon_background"
+        app:layout_constraintTop_toTopOf="@id/item_capability_background"
+        tools:text="@string/heating" />
+</androidx.constraintlayout.widget.ConstraintLayout>

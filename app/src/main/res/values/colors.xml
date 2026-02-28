@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dark_blue">#23305E</color>
+    <color name="dark_blue2">#2C5375</color>
+    <color name="red">#D10D0D</color>
+    <color name="green">#4CAF50</color>
+    <color name="black">#000000</color>
+    <color name="black_modal">#BD000000</color>
+    <color name="gray_modal">#66ACACAC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white2">#F5F6F6</color>
+    <color name="light_gray">#C8C7C7</color>
+    <color name="gray">#A9A9A9</color>
+    <color name="gray2">#9F9F9F</color>
+    <color name="blue">#0078FF</color>
+    <color name="blue2">#007AFF</color>
+</resources>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="79dp">
+
+    <View
+        android:id="@+id/line_top"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="@color/gray"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/blind_name_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="17dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="17dp"
+        android:fontFamily="@font/acre_medium"
+        android:letterSpacing="0.01"
+        android:maxLines="1"
+        android:textAlignment="viewStart"
+        android:textColor="@color/dark_blue2"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="@id/line_bottom"
+        app:layout_constraintEnd_toStartOf="@id/guideline"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/line_top"
+        tools:text="@string/all" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.46"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/line_top" />
+
+    <ImageView
+        android:id="@+id/blind_up_button"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:src="@drawable/ic_button_arrow"
+        app:layout_constraintBottom_toBottomOf="@id/blind_name_text"
+        app:layout_constraintStart_toEndOf="@id/guideline"
+        app:layout_constraintTop_toTopOf="@id/blind_name_text" />
+
+    <TextView
+        android:id="@+id/blind_stop_button"
+        android:background="@drawable/ic_rounded_line"
+        android:textSize="14sp"
+        android:paddingTop="13dp"
+        android:paddingBottom="13dp"
+        android:textAllCaps="false"
+        android:fontFamily="@font/acre_medium"
+        android:textAlignment="center"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:maxLines="1"
+        android:text="@string/stop"
+        android:textColor="@color/gray2"
+        app:layout_constraintBottom_toBottomOf="@id/blind_name_text"
+        app:layout_constraintEnd_toStartOf="@id/blind_down_button"
+        app:layout_constraintStart_toEndOf="@id/blind_up_button"
+        app:layout_constraintTop_toTopOf="@id/blind_name_text" />
+
+    <ImageView
+        android:id="@+id/blind_down_button"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:layout_marginEnd="34dp"
+        android:rotation="180"
+        android:src="@drawable/ic_button_arrow"
+        app:layout_constraintBottom_toBottomOf="@id/blind_name_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/blind_name_text" />
+
+    <View
+        android:id="@+id/line_bottom"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="@color/gray"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,21 @@
+ext {
+    version = [major: 1,
+               minor: 0,
+               patch: 10]
+
+    demo = [appName      : 'Lunegate Android',
+            applicationId: [
+                    debug     : 'com.eurekup.lunegateQAndroid',
+                    prerelease: 'com.eurekup.lunegateAndroid',
+                    release   : 'com.eurekup.lunegateAndroid'
+            ],
+
+            supportEmail : [debug: 'lunegate@gmail.com'],
+
+            apiUrl       : [
+                    debug     : 'https://us-central1-lunegate-q.cloudfunctions.net/',
+                    prerelease: 'https://us-central1-lunegatedomotichouse.cloudfunctions.net/',
+                    release   : 'https://us-central1-lunegatedomotichouse.cloudfunctions.net/',
+            ]
+    ]
+}

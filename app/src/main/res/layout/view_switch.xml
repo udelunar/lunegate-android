@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/padlock_switch_off_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="25dp"
+        android:letterSpacing="0.01"
+        android:text="@string/off"
+        android:textAlignment="viewStart"
+        android:textColor="@color/gray"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="@id/padlock_switch"
+        app:layout_constraintEnd_toStartOf="@id/padlock_switch"
+        app:layout_constraintTop_toTopOf="@id/padlock_switch" />
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/padlock_switch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/CustomSwitchStyle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/padlock_switch_on_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:letterSpacing="0.01"
+        android:text="@string/on"
+        android:textAlignment="viewStart"
+        android:textColor="@color/gray"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="@id/padlock_switch"
+        app:layout_constraintStart_toEndOf="@id/padlock_switch"
+        app:layout_constraintTop_toTopOf="@id/padlock_switch" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/home_temperature_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="25dp"
+        android:src="@drawable/ic_thermometer"
+        android:transitionName="@string/transition_home_temperature_icon"
+        app:layout_constraintBottom_toBottomOf="@id/home_temperature_value_text"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/home_temperature_value_text"
+        style="@style/HomeCurrentHeaderValueText"
+        android:layout_width="wrap_content"
+        android:layout_height="45dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="7dp"
+        android:transitionName="@string/transition_home_temperature_value_text"
+        app:layout_constraintStart_toEndOf="@id/home_temperature_icon"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="24º" />
+
+    <TextView
+        android:id="@+id/home_temperature_text"
+        style="@style/HomeCurrentHeaderText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/temperature"
+        android:transitionName="@string/transition_home_temperature_text"
+        app:layout_constraintStart_toStartOf="@id/home_temperature_value_text"
+        app:layout_constraintTop_toBottomOf="@id/home_temperature_value_text" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/home_temperature_group"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="home_temperature_icon,home_temperature_value_text,home_temperature_text"
+        tools:visibility="visible" />
+
+    <ImageView
+        android:id="@+id/home_humidity_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="25dp"
+        android:layout_marginStart="17dp"
+        android:src="@drawable/ic_drops"
+        android:transitionName="@string/transition_home_humidity_icon"
+        app:layout_constraintBottom_toBottomOf="@id/home_humidity_value_text"
+        app:layout_constraintStart_toEndOf="@id/home_temperature_text" />
+
+    <TextView
+        android:id="@+id/home_humidity_value_text"
+        style="@style/HomeCurrentHeaderValueText"
+        android:layout_width="wrap_content"
+        android:layout_height="45dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="7dp"
+        android:transitionName="@string/transition_home_humidity_value_text"
+        app:layout_constraintStart_toEndOf="@id/home_humidity_icon"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="20" />
+
+    <ImageView
+        android:id="@+id/home_humidity_percent_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="20dp"
+        android:src="@drawable/percent"
+        android:transitionName="@string/transition_home_humidity_percent_icon"
+        app:layout_constraintBottom_toBottomOf="@id/home_humidity_value_text"
+        app:layout_constraintStart_toEndOf="@id/home_humidity_value_text" />
+
+    <TextView
+        android:id="@+id/home_humidity_text"
+        style="@style/HomeCurrentHeaderText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/humidity"
+        android:transitionName="@string/transition_home_humidity_text"
+        app:layout_constraintStart_toStartOf="@id/home_humidity_value_text"
+        app:layout_constraintTop_toBottomOf="@id/home_humidity_value_text" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/home_humidity_group"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="home_humidity_icon,home_humidity_value_text,home_humidity_text,home_humidity_percent_icon"
+        tools:visibility="visible" />
+</androidx.constraintlayout.widget.ConstraintLayout>

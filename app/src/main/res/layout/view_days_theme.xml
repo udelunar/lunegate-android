@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="20dp"
+    tools:ignore="MissingConstraints">
+
+    <TextView
+        android:id="@+id/days_theme_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginEnd="20dp"
+        android:fontFamily="@font/acre_medium"
+        android:text="@string/repeat"
+        android:textAlignment="viewStart"
+        android:textColor="@color/dark_blue"
+        android:autoSizeTextType="uniform"
+        android:autoSizeMinTextSize="14sp"
+        android:autoSizeMaxTextSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/days_theme_guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_begin="54dp" />
+
+    <androidx.constraintlayout.helper.widget.Flow
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="days_theme_monday,days_theme_tuesday,days_theme_wednesday,days_theme_thursday,days_theme_friday,days_theme_saturday,days_theme_sunday"
+        app:flow_horizontalGap="5dp"
+        app:flow_wrapMode="aligned"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/days_theme_guideline" />
+
+    <TextView
+        android:id="@+id/days_theme_monday"
+        style="@style/DayInitialButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/initial_monday" />
+
+    <TextView
+        android:id="@+id/days_theme_tuesday"
+        style="@style/DayInitialButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/initial_tuesday" />
+
+    <TextView
+        android:id="@+id/days_theme_wednesday"
+        style="@style/DayInitialButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/initial_wednesday" />
+
+    <TextView
+        android:id="@+id/days_theme_thursday"
+        style="@style/DayInitialButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/initial_thursday" />
+
+    <TextView
+        android:id="@+id/days_theme_friday"
+        style="@style/DayInitialButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/initial_friday" />
+
+    <TextView
+        android:id="@+id/days_theme_saturday"
+        style="@style/DayInitialButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/initial_saturday" />
+
+    <TextView
+        android:id="@+id/days_theme_sunday"
+        style="@style/DayInitialButton"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:text="@string/initial_sunday" />
+</androidx.constraintlayout.widget.ConstraintLayout>

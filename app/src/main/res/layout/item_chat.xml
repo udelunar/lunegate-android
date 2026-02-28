@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/item_chat_user_received_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:fontFamily="@font/acre_medium"
+        android:letterSpacing="0.01"
+        android:textAlignment="center"
+        android:textColor="@color/gray2"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toTopOf="@id/item_chat_received_bubble"
+        app:layout_constraintStart_toStartOf="@id/item_chat_received_bubble"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1"
+        tools:text="@string/admin" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/item_chat_received_bubble"
+        android:layout_width="257dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/chat_receive_background"
+        app:layout_constraintBottom_toTopOf="@id/item_chat_date_received_text"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/item_chat_user_received_text">
+
+        <TextView
+            android:id="@+id/item_chat_received_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:fontFamily="@font/acre_medium"
+            android:letterSpacing="0.01"
+            android:textAlignment="textStart"
+            android:textColor="@color/dark_blue"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="@string/heating" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/item_chat_date_received_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:fontFamily="@font/acre_medium"
+        android:letterSpacing="0.01"
+        android:textAlignment="center"
+        android:textColor="@color/gray2"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@id/item_chat_received_bubble"
+        app:layout_constraintTop_toBottomOf="@id/item_chat_received_bubble"
+        tools:text="29 mar 2020" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/received_group"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="item_chat_user_received_text,item_chat_received_bubble,item_chat_date_received_text" />
+
+    <TextView
+        android:id="@+id/item_chat_user_sended_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:fontFamily="@font/acre_medium"
+        android:letterSpacing="0.01"
+        android:textAlignment="center"
+        android:textColor="@color/gray2"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toTopOf="@id/item_chat_sended_bubble"
+        app:layout_constraintEnd_toEndOf="@id/item_chat_sended_bubble"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1"
+        tools:text="@string/admin" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/item_chat_sended_bubble"
+        android:layout_width="257dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/chat_send_background"
+        app:layout_constraintBottom_toTopOf="@id/item_chat_date_received_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/item_chat_user_sended_text">
+
+        <TextView
+            android:id="@+id/item_chat_sended_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:fontFamily="@font/acre_medium"
+            android:letterSpacing="0.01"
+            android:textAlignment="textStart"
+            android:textColor="@color/dark_blue"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="@string/heating" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/item_chat_date_sended_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:fontFamily="@font/acre_medium"
+        android:letterSpacing="0.01"
+        android:textAlignment="center"
+        android:textColor="@color/gray2"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/item_chat_sended_bubble"
+        app:layout_constraintTop_toBottomOf="@id/item_chat_sended_bubble"
+        tools:text="29 mar 2020" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/sended_group"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="item_chat_user_sended_text,item_chat_sended_bubble,item_chat_date_sended_text"
+        tools:visibility="visible" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,57 @@
+apply from: 'dependencies.gradle'
+apply from: 'common_methods.gradle'
+apply from: 'variants.gradle'
+
+buildscript {
+    ext {
+        kotlin_version = '1.6.21'
+        gradle_plugin = '7.4.1'
+        google_services = '4.3.10'
+        crashlytics = '2.8.1'
+        arch_navigation = '2.6.0-alpha04'
+        ktlint = '10.1.0'
+        detekt = '1.17.1'
+        junit5 = '1.7.1.1'
+    }
+
+    repositories {
+        maven { url = "https://plugins.gradle.org/m2/" }
+        google()
+        mavenCentral()
+        jcenter()
+    }
+    dependencies {
+        classpath "com.android.tools.build:gradle:${gradle_plugin}"
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+        classpath "androidx.navigation:navigation-safe-args-gradle-plugin:$arch_navigation"
+        classpath "com.google.gms:google-services:$google_services"
+        classpath "com.google.firebase:firebase-crashlytics-gradle:$crashlytics"
+        classpath("org.jlleitschuh.gradle:ktlint-gradle:$ktlint")
+        classpath("io.gitlab.arturbosch.detekt:detekt-gradle-plugin:$detekt")
+        classpath("de.mannodermaus.gradle.plugins:android-junit5:$junit5")
+    }
+}
+
+allprojects {
+    apply from: "$rootDir/config/github/github.gradle"
+
+    repositories {
+        maven { url 'https://jitpack.io' }
+        google()
+        mavenCentral()
+        jcenter()
+
+        maven {
+            url = "https://maven.pkg.github.com/Rocket-Beer/*"
+            credentials {
+                username = getGithubUsername(rootProject)
+                password = getGithubPassword(rootProject)
+            }
+        }
+
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

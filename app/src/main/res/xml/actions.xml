@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<actions>
+    <!-- https://developer.android.com/reference/app-actions/built-in-intents/common/open-app-feature#actionsxml -->
+
+    <!-- Define an inline inventory -->
+    <!-- This sample maps supported entities with the class VoiceActionType -->
+    <entity-set entitySetId="CommandEntitySet">
+        <entity
+            name="@string/heating_on"
+            identifier="HEATING_ON" />
+        <entity
+            name="@string/heating_off"
+            identifier="HEATING_OFF" />
+        <entity
+            name="@string/cooler_on"
+            identifier="COOLER_ON" />
+        <entity
+            name="@string/cooler_off"
+            identifier="COOLER_OFF" />
+        <entity
+            name="@string/blinds_up"
+            identifier="BLINDS_UP_ALL" />
+        <entity
+            name="@string/blinds_down"
+            identifier="BLINDS_DOWN_ALL" />
+        <entity
+            name="@string/security_on"
+            identifier="SECURITY_ON" />
+        <entity
+            name="@string/security_off"
+            identifier="SECURITY_OFF" />
+    </entity-set>
+</actions>

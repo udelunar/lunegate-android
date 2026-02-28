@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_navigation"
+    app:startDestination="@+id/screen_home">
+
+    <fragment
+        android:id="@+id/screen_home"
+        android:name="com.eurekup.lunegate.ui.home.HomeFragment"
+        android:label="@string/home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_screen_home_to_screen_heating"
+            app:destination="@id/screen_heating" />
+        <action
+            android:id="@+id/action_screen_home_to_screen_cooler"
+            app:destination="@id/screen_cooler" />
+        <action
+            android:id="@+id/action_screen_home_to_screen_blinds"
+            app:destination="@id/screen_blinds" />
+        <action
+            android:id="@+id/action_screen_home_to_screen_security"
+            app:destination="@id/screen_security" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/screen_heating"
+        android:name="com.eurekup.lunegate.ui.home.HeatingFragment"
+        android:label="@string/heating" />
+
+    <fragment
+        android:id="@+id/screen_cooler"
+        android:name="com.eurekup.lunegate.ui.home.CoolerFragment"
+        android:label="@string/cooler" />
+
+    <fragment
+        android:id="@+id/screen_blinds"
+        android:name="com.eurekup.lunegate.ui.home.BlindsFragment"
+        android:label="@string/blind" />
+
+    <fragment
+        android:id="@+id/screen_security"
+        android:name="com.eurekup.lunegate.ui.home.SecurityFragment"
+        android:label="@string/secure" />
+
+    <fragment
+        android:id="@+id/screen_themes"
+        android:name="com.eurekup.lunegate.ui.themes.ThemesFragment"
+        android:label="@string/themes"
+        tools:layout="@layout/fragment_themes">
+        <action
+            android:id="@+id/action_screen_themes_to_screen_edit_theme"
+            app:destination="@id/screen_edit_theme">
+            <argument
+                android:name="theme"
+                android:defaultValue="@null"
+                app:argType="com.eurekup.lunegate.domain.model.Atmosphere"
+                app:nullable="true" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/screen_edit_theme"
+        android:name="com.eurekup.lunegate.ui.themes.ThemeEditFragment"
+        android:label="@string/themes"
+        tools:layout="@layout/fragment_theme_edit">
+        <argument
+            android:name="theme"
+            android:defaultValue="@null"
+            app:argType="com.eurekup.lunegate.domain.model.Atmosphere"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/screen_chat"
+        android:name="com.eurekup.lunegate.ui.chat.ChatFragment"
+        android:label="@string/chat"
+        tools:layout="@layout/fragment_chat" />
+
+    <fragment
+        android:id="@+id/screen_settings"
+        android:name="com.eurekup.lunegate.ui.settings.SettingsFragment"
+        android:label="@string/settings"
+        tools:layout="@layout/fragment_settings">
+        <action
+            android:id="@+id/action_screen_settings_to_edit_security_code"
+            app:destination="@id/screen_edit_security_code" />
+        <action
+            android:id="@+id/action_screen_settings_to_create_voice_actions"
+            app:destination="@id/screen_create_voice_actions" />
+        <action
+            android:id="@+id/action_screen_settings_to_add_house"
+            app:destination="@id/screen_add_house">
+            <argument
+                android:name="modal"
+                android:defaultValue="false"
+                app:argType="boolean" />
+        </action>
+        <action
+            android:id="@+id/action_screen_settings_to_change_house"
+            app:destination="@id/screen_change_house" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/screen_edit_security_code"
+        android:name="com.eurekup.lunegate.ui.settings.EditSecurityCodeFragment"
+        android:label="@string/edit_security_code" />
+
+    <fragment
+        android:id="@+id/screen_create_voice_actions"
+        android:name="com.eurekup.lunegate.ui.settings.VoiceActionsFragment"
+        android:label="@string/create_your_voice_actions" />
+
+    <activity
+        android:id="@+id/screen_add_house"
+        android:name="com.eurekup.lunegate.ui.invitation.InvitationActivity"
+        android:label="@string/invitation"
+        tools:layout="@layout/activity_invitation">
+        <argument
+            android:name="modal"
+            android:defaultValue="false"
+            app:argType="boolean" />
+    </activity>
+
+    <fragment
+        android:id="@+id/screen_change_house"
+        android:name="com.eurekup.lunegate.ui.settings.ChangeHouseFragment"
+        android:label="@string/change_house" />
+
+    <fragment
+        android:id="@+id/screen_security_warning"
+        android:name="com.eurekup.lunegate.ui.SecurityWarningFragment"
+        android:label="fragment_security_warning"
+        tools:layout="@layout/fragment_security_warning" />
+
+    <action
+        android:id="@+id/action_to_screen_home"
+        app:destination="@id/screen_home" />
+
+    <action
+        android:id="@+id/action_to_screen_themes"
+        app:destination="@id/screen_themes" />
+
+    <action
+        android:id="@+id/action_to_screen_chat"
+        app:destination="@id/screen_chat" />
+
+    <action
+        android:id="@+id/action_to_screen_settings"
+        app:destination="@id/screen_settings" />
+
+    <action
+        android:id="@+id/action_to_screen_security_warning"
+        app:destination="@id/screen_security_warning" />
+
+    <include app:graph="@navigation/settings_navigation" />
+</navigation>

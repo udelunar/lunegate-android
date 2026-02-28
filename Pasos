@@ -1,0 +1,20 @@
+Generar version:
+1) Poner en produccion el build variant
+2) Build -> Generate  signed bundle /apk
+3) PUlsamos bundle
+4) Firma: 
+key store path: pulsar Choose existing y seleccionar "lunegate_keystore"
+storeFilePath=../lunegate_keystore
+storePassword=5SdW.k?g%&dvXyr7
+keyPassword=:Y_32qYt98h$}]D6
+keyAlias=lunegate
+
+5) Seleccionar release
+6) Genera la firma: private_key.pepk
+7) Se genera en : lunegate-android -> app -> demo -> release -> app-demo-release.aab
+
+Subir store:
+
+1) abrir app
+2) Ir explotado de app bundles y pulsar en subir nueva version
+3) Prueba cerrada -> entrar en version -> y agregar nueva compilacion.

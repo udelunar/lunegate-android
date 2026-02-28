@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/home_navigation"
+    app:startDestination="@+id/screen_home">
+
+    <fragment
+        android:id="@+id/screen_home"
+        android:name="com.eurekup.lunegate.ui.home.HomeFragment"
+        android:label="@string/home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_screen_home_to_screen_heating"
+            app:destination="@id/screen_heating" />
+        <action
+            android:id="@+id/action_screen_home_to_screen_cooler"
+            app:destination="@id/screen_cooler" />
+        <action
+            android:id="@+id/action_screen_home_to_screen_blinds"
+            app:destination="@id/screen_blinds" />
+        <action
+            android:id="@+id/action_screen_home_to_screen_security"
+            app:destination="@id/screen_security" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/screen_heating"
+        android:name="com.eurekup.lunegate.ui.home.HeatingFragment"
+        android:label="@string/heating" />
+
+    <fragment
+        android:id="@+id/screen_cooler"
+        android:name="com.eurekup.lunegate.ui.home.CoolerFragment"
+        android:label="@string/cooler" />
+
+    <fragment
+        android:id="@+id/screen_blinds"
+        android:name="com.eurekup.lunegate.ui.home.BlindsFragment"
+        android:label="@string/blind" />
+
+    <fragment
+        android:id="@+id/screen_security"
+        android:name="com.eurekup.lunegate.ui.home.SecurityFragment"
+        android:label="@string/secure" />
+</navigation>

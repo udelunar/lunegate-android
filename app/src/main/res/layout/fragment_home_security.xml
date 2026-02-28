@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    tools:background="@drawable/morning_background">
+
+    <ImageView
+        android:id="@+id/back_button"
+        android:layout_width="35dp"
+        android:layout_height="45dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="50dp"
+        android:paddingTop="10dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="10dp"
+        android:src="@drawable/ic_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <include
+        android:id="@+id/current_status_header"
+        layout="@layout/view_current_header"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="30dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/back_button" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/home_security_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="50dp"
+        android:background="@drawable/card_background"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/item_capability_icon_background">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="10dp">
+
+                <ImageView
+                    android:id="@+id/padlock_image"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="120dp"
+                    android:src="@drawable/ic_padlock"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/padlock_switch_off_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="25dp"
+                    android:letterSpacing="0.01"
+                    android:text="@string/off"
+                    android:textAlignment="viewStart"
+                    android:textColor="@color/gray"
+                    android:textSize="16sp"
+                    app:layout_constraintBottom_toBottomOf="@id/padlock_switch"
+                    app:layout_constraintEnd_toStartOf="@id/padlock_switch"
+                    app:layout_constraintTop_toTopOf="@id/padlock_switch" />
+
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/padlock_switch"
+                    style="@style/CustomSwitchStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="69dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/padlock_image" />
+
+                <TextView
+                    android:id="@+id/padlock_switch_on_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="25dp"
+                    android:letterSpacing="0.01"
+                    android:text="@string/on"
+                    android:textAlignment="viewStart"
+                    android:textColor="@color/gray"
+                    android:textSize="16sp"
+                    app:layout_constraintBottom_toBottomOf="@id/padlock_switch"
+                    app:layout_constraintStart_toEndOf="@id/padlock_switch"
+                    app:layout_constraintTop_toTopOf="@id/padlock_switch" />
+
+                <androidx.constraintlayout.widget.Group
+                    android:id="@+id/home_security_switch_group"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:visibility="visible"
+                    app:constraint_referenced_ids="padlock_image,padlock_switch_off_text,padlock_switch,padlock_switch_on_text"
+                    tools:visibility="gone" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/home_security_code_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    android:layout_marginTop="120dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:visibility="visible">
+
+                    <TextView
+                        android:id="@+id/padlock_code_text"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="32dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="32dp"
+                        android:letterSpacing="0.01"
+                        android:text="@string/security_code_off_question"
+                        android:textAlignment="center"
+                        android:textColor="@color/dark_blue"
+                        android:textSize="13sp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/padlock_code_input_edit"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="35dp"
+                        android:layout_marginTop="30dp"
+                        android:layout_marginEnd="35dp"
+                        android:background="@drawable/input_background"
+                        android:elevation="8dp"
+                        android:hint="------"
+                        android:inputType="number"
+                        android:letterSpacing="0.01"
+                        android:maxLength="6"
+                        android:textColorHint="@color/dark_blue"
+                        android:theme="@style/TextInputEditStyle"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/padlock_code_text"
+                        tools:text="123456" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/padlock_code_accept_button"
+                        style="@style/TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="40dp"
+                        android:enabled="false"
+                        android:text="@string/accept"
+                        android:textSize="18sp"
+                        app:layout_constraintEnd_toStartOf="@id/padlock_code_cancel_button"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/padlock_code_input_edit" />
+
+                    <ProgressBar
+                        android:id="@+id/loader"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:indeterminate="true"
+                        android:visibility="gone"
+                        app:layout_constraintEnd_toStartOf="@id/padlock_code_cancel_button"
+                        app:layout_constraintStart_toEndOf="@id/padlock_code_accept_button"
+                        app:layout_constraintTop_toTopOf="@id/padlock_code_accept_button"
+                        tools:visibility="visible" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/padlock_code_cancel_button"
+                        style="@style/TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/cancel"
+                        android:textSize="18sp"
+                        app:layout_constraintBottom_toBottomOf="@id/padlock_code_accept_button"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/padlock_code_accept_button"
+                        app:layout_constraintTop_toTopOf="@id/padlock_code_accept_button" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@+id/item_capability_icon_background"
+        android:layout_width="115dp"
+        android:layout_height="155dp"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/ic_capability_detail_background"
+        android:transitionName="@string/transition_item_capability_background"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/current_status_header" />
+
+    <ImageView
+        android:id="@+id/item_capability_icon"
+        android:layout_width="40dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="21dp"
+        android:scaleType="center"
+        android:src="@drawable/ic_security"
+        android:transitionName="@string/transition_item_secure_capability_icon"
+        app:layout_constraintEnd_toEndOf="@id/item_capability_icon_background"
+        app:layout_constraintStart_toStartOf="@id/item_capability_icon_background"
+        app:layout_constraintTop_toTopOf="@id/item_capability_icon_background" />
+
+    <TextView
+        android:id="@+id/item_capability_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="7dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="7dp"
+        android:fontFamily="@font/acre_medium"
+        android:letterSpacing="0.01"
+        android:maxLines="1"
+        android:text="@string/secure"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="14.3sp"
+        android:transitionName="@string/transition_item_secure_capability_text"
+        app:layout_constraintEnd_toEndOf="@id/item_capability_icon_background"
+        app:layout_constraintStart_toStartOf="@id/item_capability_icon_background"
+        app:layout_constraintTop_toBottomOf="@id/item_capability_icon" />
+
+    <TextView
+        android:id="@+id/item_capability_status_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="7dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="7dp"
+        android:fontFamily="@font/acre_medium"
+        android:letterSpacing="0.01"
+        android:maxLines="1"
+        android:textAlignment="center"
+        android:textAllCaps="true"
+        android:textColor="@color/white"
+        android:textSize="14.3sp"
+        app:layout_constraintEnd_toEndOf="@id/item_capability_icon_background"
+        app:layout_constraintStart_toStartOf="@id/item_capability_icon_background"
+        app:layout_constraintTop_toBottomOf="@id/item_capability_text"
+        tools:text="@string/off" />
+</androidx.constraintlayout.widget.ConstraintLayout>

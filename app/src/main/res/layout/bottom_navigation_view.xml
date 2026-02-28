@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/container"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:background="@drawable/ic_bottom_background"
+    tools:ignore="MissingConstraints">
+
+    <androidx.constraintlayout.helper.widget.Flow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="home_bottom_item,themes_bottom_item,chat_bottom_item,settings_bottom_item"
+        app:flow_horizontalGap="0dp"
+        app:flow_wrapMode="aligned"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/home_bottom_item"
+        style="@style/MenuIconButton"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        app:icon="@drawable/ic_home_selector" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/themes_bottom_item"
+        style="@style/MenuIconButton"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        app:icon="@drawable/ic_themes_selector" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/chat_bottom_item"
+        style="@style/MenuIconButton"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        app:icon="@drawable/ic_chat_selector" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/settings_bottom_item"
+        style="@style/MenuIconButton"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        app:icon="@drawable/ic_settings_selector" />
+</androidx.constraintlayout.widget.ConstraintLayout>

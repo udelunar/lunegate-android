@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/theme_navigation"
+    app:startDestination="@+id/screen_themes">
+
+    <fragment
+        android:id="@+id/screen_themes"
+        android:name="com.eurekup.lunegate.ui.themes.ThemesFragment"
+        android:label="@string/themes"
+        tools:layout="@layout/fragment_themes">
+        <action
+            android:id="@+id/action_screen_themes_to_screen_edit_theme"
+            app:destination="@id/screen_edit_theme">
+            <argument
+                android:name="theme"
+                android:defaultValue="@null"
+                app:argType="com.eurekup.lunegate.domain.model.Atmosphere"
+                app:nullable="true" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/screen_edit_theme"
+        android:name="com.eurekup.lunegate.ui.themes.ThemeEditFragment"
+        android:label="@string/themes"
+        tools:layout="@layout/fragment_theme_edit">
+        <argument
+            android:name="theme"
+            android:defaultValue="@null"
+            app:argType="com.eurekup.lunegate.domain.model.Atmosphere"
+            app:nullable="true" />
+    </fragment>
+</navigation>

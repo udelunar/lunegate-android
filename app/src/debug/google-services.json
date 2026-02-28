@@ -1,0 +1,83 @@
+{
+  "project_info": {
+    "project_number": "729733596327",
+    "firebase_url": "https://lunegate-q.firebaseio.com",
+    "project_id": "lunegate-q",
+    "storage_bucket": "lunegate-q.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729733596327:android:de575554172ecc3501c782",
+        "android_client_info": {
+          "package_name": "com.eurekup.lunegateQ"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "729733596327-1a30peehcuf7jp8mka27ljmcrhnvs20r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfLHDGJ8M3cCN-jji6gYjeh3cFo4ddfkg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "729733596327-1a30peehcuf7jp8mka27ljmcrhnvs20r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "729733596327-475ftmpplkm8tg8llkjctrkhk0ghud6h.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.eurekup.lunegateQ"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:729733596327:android:fb9919484680bd1201c782",
+        "android_client_info": {
+          "package_name": "com.eurekup.lunegateQAndroid"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "729733596327-1a30peehcuf7jp8mka27ljmcrhnvs20r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfLHDGJ8M3cCN-jji6gYjeh3cFo4ddfkg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "729733596327-1a30peehcuf7jp8mka27ljmcrhnvs20r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "729733596327-475ftmpplkm8tg8llkjctrkhk0ghud6h.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.eurekup.lunegateQ"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

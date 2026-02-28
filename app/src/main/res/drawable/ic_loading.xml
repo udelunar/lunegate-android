@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rotate xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="1"
+    android:fromDegrees="0"
+    android:pivotX="50%"
+    android:pivotY="50%"
+    android:toDegrees="360">
+    <!--Duration = 1 means that the rotation will be done in 1 second
+    increase duration if you want to speed up the rotation -->
+
+    <shape
+        android:innerRadiusRatio="3"
+        android:shape="ring"
+        android:thicknessRatio="8"
+        android:useLevel="false">
+        <size
+            android:width="48dip"
+            android:height="48dip" />
+
+        <gradient
+            android:centerColor="#f96047"
+            android:centerY="0.50"
+            android:endColor="#fb9c8d"
+            android:startColor="#f72d0c"
+            android:type="sweep"
+            android:useLevel="false" />
+    </shape>
+
+</rotate>
